@@ -16,7 +16,7 @@ SECRET = re.compile(r'(?i)(?:-----BEGIN (?:[A-Z0-9 ]*?)PRIVATE KEY-----|'
                     r'\b(?:gh[pousr]_|github_pat_|sk-(?:proj-)?|xox[baprs]-)[a-zA-Z0-9_-]{16,}|'
                     r'\bAKIA[A-Z0-9]{16}\b|(?:https?|ssh)://[^/\s]+:[^/\s]+@|'
                     r'(?i:\b(?:api[_-]?key|token|secret|password|private[_-]?key|access[_-]?token)'
-                    r"""['"]?\s*[:=]\s*['"]?[^\s'";,{}]{6,})|bearer\s+[a-zA-Z0-9._-]{12,})""")
+                    r"""['"]?\s*[:=]\s*(?!['"]--[\w-]+['"]|[\w$]+\.querySelector\()['"]?[^\s'";,{}]{6,})|bearer\s+[a-zA-Z0-9._-]{12,})""")
 
 
 class HistoryError(Exception):
