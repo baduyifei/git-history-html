@@ -1,0 +1,4 @@
+interface:
+  display_name: "aaa · 本地 Git 提交记录"
+  short_description: "生成或核对当前项目的离线 Git 提交记录，支持历史版本预览"
+  default_prompt: "用 $aaa-git-history-html 刷新当前项目的本地 Git 提交记录，并核对总数和最新提交。"
